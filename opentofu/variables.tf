@@ -209,3 +209,21 @@ variable "jenkins_password" {
   type        = string
   default     = "password123"
 }
+
+variable "tailscale_ip" {
+  description = "LAN IP for Tailscale firewall/router"
+  type        = string
+  default     = "192.168.1.156"
+}
+
+variable "tailscale_username" {
+  description = "Tailscale VM username"
+  type        = string
+  default     = "tailscale"
+}
+
+variable "tailscale_password" {
+  description = "Tailscale VM password"
+  type        = string
+  default     = "password123"
+}
