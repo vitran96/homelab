@@ -26,6 +26,11 @@ output "vm_summary" {
       ip   = "192.168.1.155"
       url  = "http://192.168.1.155:5000"
     }
+    vault = {
+      vmid = proxmox_virtual_environment_vm.vault.vm_id
+      ip   = "192.168.1.156"
+      url  = "http://192.168.1.156:8200"
+    }
     # vpn = {
     #   vmid = proxmox_virtual_environment_vm.vpn.vm_id
     #   ip   = "192.168.1.155"

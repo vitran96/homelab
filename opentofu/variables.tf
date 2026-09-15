@@ -210,20 +210,20 @@ variable "jenkins_password" {
   default     = "password123"
 }
 
-variable "tailscale_ip" {
-  description = "LAN IP for Tailscale firewall/router"
+variable "vault_ip" {
+  description = "LAN IP for Vault firewall/router"
   type        = string
   default     = "192.168.1.156"
 }
 
-variable "tailscale_username" {
-  description = "Tailscale VM username"
+variable "vault_username" {
+  description = "Vault VM username"
   type        = string
-  default     = "tailscale"
+  default     = "vault"
 }
 
-variable "tailscale_password" {
-  description = "Tailscale VM password"
+variable "vault_password" {
+  description = "Vault VM password"
   type        = string
   default     = "password123"
 }
