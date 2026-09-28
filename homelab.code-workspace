@@ -1,14 +1,17 @@
 {
-	"folders": [
-		{
-			"path": "."
-		},
-		{
-			"path": "ansible"
-		},
-		{
-			"path": "opentofu"
-		}
-	],
-	"settings": {}
+    "folders": [
+        {
+            "path": "."
+        },
+        {
+            "path": "ansible"
+        },
+        {
+            "path": "opentofu"
+        },
+        {
+            "path": "helm"
+        }
+    ],
+    "settings": {}
 }
